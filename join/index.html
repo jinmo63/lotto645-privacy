@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6/45 번호 뽑기 – 워치 앱 테스터 참여</title>
+<meta name="description" content="갤럭시 워치(Wear OS)용 6/45 번호 뽑기 앱 비공개 테스트 참여 안내">
+<style>
+  :root { --navy:#0d1b3e; --blue:#1f3d8a; --gold:#ffcc33; --ink:#1b2540; --muted:#5b6788; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    background: #f3f5fb; color: var(--ink); line-height: 1.55;
+  }
+  header {
+    background: radial-gradient(circle at 85% 10%, var(--blue), var(--navy) 60%);
+    color: #fff; padding: 28px 20px 30px; text-align: center;
+  }
+  header img.icon { width: 64px; height: 64px; border-radius: 16px; }
+  header h1 { font-size: 1.6rem; margin-top: 10px; letter-spacing: -0.5px; }
+  header p { color: #cdd8f5; margin-top: 6px; font-size: 0.98rem; }
+  .badge { display: inline-block; background: var(--gold); color: var(--navy); font-weight: 800;
+           font-size: 0.85rem; padding: 4px 12px; border-radius: 999px; margin-top: 12px; }
+  main { max-width: 520px; margin: -14px auto 0; padding: 0 16px 40px; }
+  .card { background: #fff; border-radius: 16px; padding: 20px; margin-top: 14px;
+          box-shadow: 0 2px 10px rgba(13,27,62,.08); }
+  .need { font-size: 0.95rem; color: var(--muted); }
+  .need b { color: var(--ink); }
+  .step { display: flex; gap: 14px; align-items: flex-start; }
+  .num { flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--navy); color: #fff;
+         font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .step h2 { font-size: 1.1rem; }
+  .step p { font-size: 0.93rem; color: var(--muted); margin-top: 4px; }
+  .btn { display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 1.05rem;
+         background: var(--navy); color: #fff; padding: 14px; border-radius: 12px; margin-top: 12px; }
+  .btn.gold { background: var(--gold); color: var(--navy); }
+  .tip { background: #fff8e0; border-radius: 10px; padding: 10px 12px; font-size: 0.9rem; margin-top: 10px; }
+  .shot { display: block; width: 180px; height: 180px; margin: 6px auto 0; border-radius: 50%;
+          border: 8px solid #2b2f3a; background: #000 url("watch.png") center/cover; }
+  ul.feat { list-style: none; margin-top: 12px; font-size: 0.95rem; }
+  ul.feat li { padding-left: 18px; position: relative; margin-top: 4px; }
+  ul.feat li::before { content: ""; position: absolute; left: 0; top: 9px; width: 8px; height: 8px;
+                       border-radius: 50%; background: var(--gold); }
+  footer { max-width: 520px; margin: 0 auto; padding: 0 20px 40px; font-size: 0.82rem; color: var(--muted); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <img class="icon" src="icon.png" alt="">
+  <h1>6/45 번호 뽑기</h1>
+  <p>손목 위에서 바로 뽑는 로또 6/45 번호 – 갤럭시 워치 앱</p>
+  <span class="badge">무료 테스터 모집 중</span>
+</header>
+
+<main>
+  <div class="card">
+    <div class="shot" role="img" aria-label="워치 화면: 5게임 번호"></div>
+    <ul class="feat">
+      <li>화면을 톡 누르면 한 게임씩, 5게임 한 번에</li>
+      <li>"로또 번호 추천해 줘" 말로 뽑기</li>
+      <li>회차별 당첨 번호와 자주 나온 번호 통계</li>
+    </ul>
+  </div>
+
+  <div class="card need">
+    <b>필요한 것</b> · Wear OS 워치(갤럭시 워치4 이상 등) · 워치에 등록된 Google 계정 · <b>만 19세 이상</b><br>
+    아래 ①, ②는 <b>워치에 등록된 것과 같은 Google 계정</b>으로 해 주세요.
+  </div>
+
+  <div class="card step">
+    <div class="num">1</div>
+    <div style="flex:1">
+      <h2>테스터 그룹 가입</h2>
+      <p>버튼을 누르고 <b>"그룹 가입"</b>을 누르세요. 가입하면 테스터로 자동 등록돼요. 그룹 메일은 오지 않아요.</p>
+      <a class="btn" href="https://groups.google.com/g/lotto645-watch-testers">테스터 그룹 가입하기</a>
+    </div>
+  </div>
+
+  <div class="card step">
+    <div class="num">2</div>
+    <div style="flex:1">
+      <h2>테스터 되기</h2>
+      <p>버튼을 누르고 <b>"테스터 되기"</b>를 누르세요. 방금 가입했다면 몇 분 뒤에 열어야 할 수도 있어요.</p>
+      <a class="btn gold" href="https://play.google.com/apps/testing/kr.lottobot.watch">테스터 되기</a>
+    </div>
+  </div>
+
+  <div class="card step">
+    <div class="num">3</div>
+    <div style="flex:1">
+      <h2>워치에 설치</h2>
+      <p>Play 스토어 앱 페이지에서 <b>"설치" 옆 ▼</b>(또는 "다른 기기에서 사용 가능")를 눌러 <b>워치를 선택</b>하세요.
+         워치의 Play 스토어에서 "6/45 번호 뽑기"를 검색해도 돼요.</p>
+      <div class="tip">폰에 <b>"호환되지 않는 기기"</b>라고 나오는 건 정상이에요. 워치 전용 앱이라서예요.</div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=kr.lottobot.watch">Play 스토어에서 열기</a>
+    </div>
+  </div>
+
+  <div class="card step">
+    <div class="num">4</div>
+    <div style="flex:1">
+      <h2>14일만 지우지 말고 써 주세요</h2>
+      <p>정식 출시 조건이에요. 불편한 점이나 오류는
+         <a href="mailto:lotto645.watch@gmail.com">lotto645.watch@gmail.com</a>으로 알려 주세요.</p>
+      <div class="tip">설치가 안 되면: 폰의 <b>Galaxy Wearable 앱 → 워치 설정 → 계정 및 백업 → Google 계정</b>에서
+        ①, ②에 쓴 계정이 워치에 있는지 확인해 주세요.</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  이 앱은 번호를 무작위·통계 방식으로 골라 줄 뿐 <b>당첨을 보장하지 않습니다.</b> 복권은 적당히 즐기세요.<br>
+  그룹에 가입한 Google 계정 주소는 테스터 등록에만 쓰이고, 회원 목록은 관리자만 볼 수 있어요.<br>
+  <a href="../">개인정보처리방침</a>
+</footer>
+</body>
+</html>
